@@ -1,0 +1,231 @@
+{
+  "rows": {
+    "train": 9239,
+    "test": 2310
+  },
+  "models": {
+    "keyword rules": {
+      "accuracy": 0.6688311688311688,
+      "macro_f1": 0.7002528832024291,
+      "unseen_phrasing_accuracy": 0.6964504283965728
+    },
+    "complement NB": {
+      "accuracy": 0.8679653679653679,
+      "macro_f1": 0.8664247659544365,
+      "unseen_phrasing_accuracy": 0.755609955120359
+    },
+    "logistic (word+char)": {
+      "accuracy": 0.8649350649350649,
+      "macro_f1": 0.8681642518937298,
+      "unseen_phrasing_accuracy": 0.8800489596083231
+    },
+    "linear SVM, calibrated (word+char)": {
+      "accuracy": 0.8913419913419913,
+      "macro_f1": 0.8921519400618273,
+      "unseen_phrasing_accuracy": 0.8784169726642187
+    }
+  },
+  "abstain": {
+    "target_precision": 0.97,
+    "threshold": 0.6930494320690137,
+    "auto_coverage": 0.8142857142857143,
+    "auto_accuracy": 0.9702286018075492,
+    "human_accuracy_needed_on": 0.18571428571428572,
+    "accuracy_if_no_abstain": 0.8913419913419913,
+    "vague_tickets_to_human": 0.9880239520958084
+  },
+  "unseen_phrasing": {
+    "auto_coverage": 0.22643818849449204,
+    "auto_accuracy": 0.8936936936936937,
+    "accuracy_if_no_abstain": 0.8784169726642187
+  },
+  "per_queue": {
+    "account_closure": {
+      "precision": 0.8823529411764706,
+      "recall": 0.9051724137931034,
+      "f1-score": 0.8936170212765957,
+      "support": 116.0
+    },
+    "app_bug": {
+      "precision": 0.8471615720524017,
+      "recall": 0.7950819672131147,
+      "f1-score": 0.8202959830866807,
+      "support": 244.0
+    },
+    "billing_charges": {
+      "precision": 0.9154929577464789,
+      "recall": 0.9154929577464789,
+      "f1-score": 0.9154929577464789,
+      "support": 213.0
+    },
+    "feature_request": {
+      "precision": 0.9191919191919192,
+      "recall": 0.8348623853211009,
+      "f1-score": 0.875,
+      "support": 109.0
+    },
+    "fraud_report": {
+      "precision": 0.9126984126984127,
+      "recall": 0.9745762711864406,
+      "f1-score": 0.9426229508196722,
+      "support": 118.0
+    },
+    "kyc_verification": {
+      "precision": 0.9295154185022027,
+      "recall": 0.9173913043478261,
+      "f1-score": 0.9234135667396062,
+      "support": 230.0
+    },
+    "login_access": {
+      "precision": 0.8987730061349694,
+      "recall": 0.8960244648318043,
+      "f1-score": 0.8973966309341501,
+      "support": 327.0
+    },
+    "other": {
+      "precision": 0.95,
+      "recall": 0.8085106382978723,
+      "f1-score": 0.8735632183908046,
+      "support": 94.0
+    },
+    "payment_failed": {
+      "precision": 0.8706293706293706,
+      "recall": 0.9120879120879121,
+      "f1-score": 0.8908765652951699,
+      "support": 546.0
+    },
+    "refund_status": {
+      "precision": 0.8808777429467085,
+      "recall": 0.8977635782747604,
+      "f1-score": 0.8892405063291139,
+      "support": 313.0
+    },
+    "accuracy": 0.8913419913419913,
+    "macro avg": {
+      "precision": 0.9006693341078934,
+      "recall": 0.8856963893100416,
+      "f1-score": 0.8921519400618273,
+      "support": 2310.0
+    },
+    "weighted avg": {
+      "precision": 0.8917819852013794,
+      "recall": 0.8913419913419913,
+      "f1-score": 0.8909592843569021,
+      "support": 2310.0
+    }
+  },
+  "p1": {
+    "threshold": 0.3445250640758791,
+    "recall": 0.9518072289156626,
+    "precision": 0.648870636550308,
+    "flag_rate": 0.21082251082251083
+  },
+  "label_noise": {
+    "flagged": 465,
+    "flagged_actually_mislabeled": 0.7376344086021506,
+    "share_of_mislabels_found": 0.75054704595186,
+    "mislabel_rate": 0.04946422773027384
+  },
+  "top_terms": {
+    "account_closure": [
+      "delete",
+      "permanently",
+      "data",
+      "close",
+      "permanently delete",
+      "balance",
+      "want",
+      "delete data"
+    ],
+    "app_bug": [
+      "update",
+      "blank",
+      "notifications",
+      "history",
+      "slow",
+      "freezes",
+      "latest",
+      "issue"
+    ],
+    "billing_charges": [
+      "fee",
+      "gst",
+      "explain",
+      "charges",
+      "subscription fee",
+      "subscription",
+      "charged",
+      "extra"
+    ],
+    "feature_request": [
+      "add",
+      "great monthly",
+      "monthly",
+      "add support",
+      "great",
+      "report",
+      "credit",
+      "card upi"
+    ],
+    "fraud_report": [
+      "did",
+      "did transaction",
+      "gone",
+      "block",
+      "asking otp",
+      "person",
+      "got asking",
+      "unauthorised"
+    ],
+    "kyc_verification": [
+      "kyc",
+      "pan",
+      "midway",
+      "aadhaar pan",
+      "aadhaar",
+      "kyc pending",
+      "video kyc",
+      "video"
+    ],
+    "login_access": [
+      "pin",
+      "changed",
+      "access",
+      "changed phone",
+      "otp",
+      "otp coming",
+      "coming",
+      "phone access"
+    ],
+    "other": [
+      "change",
+      "address",
+      "customer",
+      "change email",
+      "email address",
+      "timings",
+      "care",
+      "customer care"
+    ],
+    "payment_failed": [
+      "got",
+      "cut",
+      "says",
+      "went",
+      "payment",
+      "failed",
+      "stuck",
+      "bank"
+    ],
+    "refund_status": [
+      "credited",
+      "order",
+      "days",
+      "refund",
+      "reversal",
+      "refund credited",
+      "payment supposed",
+      "order txn_id"
+    ]
+  }
+}

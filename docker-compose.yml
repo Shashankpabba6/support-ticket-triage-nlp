@@ -1,0 +1,22 @@
+services:
+  train:
+    build: .
+    image: ticket-triage:latest
+    command: ["python", "-m", "triage.train"]
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+      - ./reports:/app/reports
+
+  api:
+    image: ticket-triage:latest
+    depends_on:
+      train: { condition: service_completed_successfully }
+    ports: ["8000:8000"]
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+
+  tests:
+    image: ticket-triage:latest
+    command: ["python", "-m", "pytest", "-q", "-p", "no:cacheprovider"]
+    profiles: ["tools"]
